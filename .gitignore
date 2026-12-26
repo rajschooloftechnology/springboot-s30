@@ -1,0 +1,21 @@
+# Eclipse / STS
+.metadata/
+.settings/
+.project
+.classpath
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# Environment files
+.env
