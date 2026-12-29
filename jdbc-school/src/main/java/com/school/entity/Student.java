@@ -1,5 +1,6 @@
 package com.school.entity;
 
+import java.time.LocalDate;
 
 public class Student {
 	
@@ -7,7 +8,7 @@ public class Student {
 	private String fullname;
 	private String grade;
 	private String gender;
-	private String dob;
+	private LocalDate dob;
 	private String address;
 	
 	public Student() {
@@ -15,7 +16,7 @@ public class Student {
 		// TODO Auto-generated constructor stub
 	}
 	
-	public Student(int adm_no, String fullname, String grade, String gender, String dob, String address) {
+	public Student(int adm_no, String fullname, String grade, String gender, LocalDate dob, String address) {
 		super();
 		this.adm_no = adm_no;
 		this.fullname = fullname;
@@ -57,11 +58,11 @@ public class Student {
 		this.gender = gender;
 	}
 
-	public String getDob() {
+	public LocalDate getDob() {
 		return dob;
 	}
 
-	public void setDob(String dob) {
+	public void setDob(LocalDate dob) {
 		this.dob = dob;
 	}
 
