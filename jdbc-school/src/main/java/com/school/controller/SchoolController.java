@@ -11,7 +11,7 @@ public class SchoolController {
 
 	public void addStudent(Student student) throws SQLException {
 
-		boolean result = service.addStudent(student);
+		boolean result = service.addStudentService(student);
 
 		System.out.println(result ? "Student added successfully" : "Student could not be added");
 	}

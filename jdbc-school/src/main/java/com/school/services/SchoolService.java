@@ -9,7 +9,7 @@ public class SchoolService {
 
 	private final SchoolRepository repository = new SchoolRepository();
 
-	public boolean addStudent(Student student) throws SQLException {
+	public boolean addStudentService(Student student) throws SQLException {
 
 		if (student.getAdm_no() <= 0) {
 			throw new IllegalArgumentException("Invalid student ID");
